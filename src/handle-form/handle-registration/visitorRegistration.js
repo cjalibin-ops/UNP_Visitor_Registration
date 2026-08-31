@@ -6,7 +6,7 @@ import { showToast } from "../function/toascontainer.js";
  API CLIENT CONFIGURATION
  ==========================================
 */
-const API_URL = "/api/visitor-registration";
+const API_URL = "api/visitor-registration";
 
 export const apiClient = httpClient.create({
   baseURL: API_URL,
