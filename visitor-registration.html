@@ -4,18 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UNP | Visitor Security Registration</title>
-    <link rel="stylesheet" href="src/styles/style.css" />
-    <link rel="stylesheet" href="src/styles/toascontainer.css" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    
-    <!-- Styling & Icons -->
-    <script src="src/styles/tailwindcss"></script>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/src/styles/style.css" />
+    <link rel="stylesheet" href="/src/styles/toascontainer.css" />
+
+    <!-- Fonts & Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap"
       rel="stylesheet"
     />
-    <script src="src/lib/lucide.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
   </head>
   <body
     class="bg-[#F8FAFC] text-slate-900 selection:bg-[#FFD700] selection:text-[#003366]"
@@ -30,7 +32,7 @@
             <a href="#" class="flex items-center space-x-3 group">
               <div class="p-2.5 rounded-xl transition-all duration-300">
                 <img
-                  src="src/image/UNP-logo-design.png"
+                  src="/src/image/UNP-logo-design.png"
                   alt="UNP Logo"
                   class="w-12 h-12 object-cover rounded-[50%] animate-pulse"
                 />
@@ -652,7 +654,6 @@
     </script>
 
     <!-- Scripts -->
-    <script type="module" src="./src/handle-form/handle-registration/visitorRegistration.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="/src/handle-form/handle-registration/visitorRegistration.js"></script>
   </body>
 </html>

@@ -1,4 +1,4 @@
-import httpClient from "https://esm.sh/axios";
+import httpClient from "https://cdn.jsdelivr.net/npm/axios@1.6.0/+esm";
 import { showToast } from "../function/toascontainer.js";
 
 /*
