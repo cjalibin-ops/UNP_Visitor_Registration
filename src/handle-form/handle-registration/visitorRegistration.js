@@ -6,7 +6,11 @@ import { showToast } from "../function/toascontainer.js";
  API CLIENT CONFIGURATION
  ==========================================
 */
-const API_URL = "api/visitor-registration";
+//const API_URL = "api/visitor-registration";
+const API_ORIGIN = window.location.protocol + "//" + window.location.hostname;
+const API_URL =
+  API_ORIGIN +
+  "/UNP-Visitor-Monitoring/UNP_Visitor_Registration/src/backend/handle-registration/visitorRegistration.php";
 
 export const apiClient = httpClient.create({
   baseURL: API_URL,

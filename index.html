@@ -4,21 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UNP | Visitor Security Registration</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Custom Styles -->
-    <link rel="stylesheet" href="/src/styles/style.css" />
-    <link rel="stylesheet" href="/src/styles/toascontainer.css" />
+    <link rel="stylesheet" href="src/styles/style.css" />
+    <link rel="stylesheet" href="src/styles/toascontainer.css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-    <!-- Fonts & Icons -->
+    
+    <!-- Styling & Icons -->
+    <script src="src/styles/tailwindcss"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap"
       rel="stylesheet"
     />
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="src/lib/lucide.min.js"></script>
   </head>
   <body
     class="bg-[#F8FAFC] text-slate-900 selection:bg-[#FFD700] selection:text-[#003366]"
@@ -579,7 +576,7 @@
       id="successOverlay"
       class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-[#003366]/40 backdrop-blur-xl"
     >
-      <div  
+      <div
         class="max-w-md w-full bg-white rounded-[3rem] shadow-2xl overflow-hidden animate-pop"
       >
         <div class="bg-emerald-600 p-10 text-white text-center relative">
@@ -617,6 +614,21 @@
               class="text-xs font-mono font-bold text-slate-400"
             ></p>
           </div>
+
+          <div class="grid grid-cols-2 gap-4 w-full mt-8">
+            <button
+              onclick="window.print()"
+              class="bg-slate-100 hover:bg-slate-200 text-slate-700 py-4 rounded-2xl font-bold text-xs uppercase tracking-widest transition-all flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <i data-lucide="printer" class="w-4 h-4"></i> Print
+            </button>
+            <button
+              onclick="location.reload()"
+              class="unp-bg-blue text-white py-4 rounded-2xl font-bold text-xs uppercase tracking-widest transition-all shadow-lg flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <i data-lucide="home" class="w-4 h-4"></i> Home
+            </button>
+          </div>
         </div>
 
         <div class="bg-slate-50 py-4 text-center border-t border-slate-100">
@@ -648,13 +660,14 @@
         </p>
       </div>
     </footer>
-    <script>
-            // Init Icons
-        lucide.createIcons();
 
+    <script>
+        // Init Icons
+        lucide.createIcons();
     </script>
 
     <!-- Scripts -->
-    <script type="module" src="src/handle-form/handle-registration/visitorRegistration.js"></script>
+    <script type="module" src="./src/handle-form/handle-registration/visitorRegistration.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
   </body>
 </html>
