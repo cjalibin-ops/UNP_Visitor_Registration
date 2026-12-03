@@ -1,0 +1,17 @@
+{
+  "name": "unp-visitor-registration",
+  "version": "1.0.0",
+  "description": "UNP Visitor Security Registration System",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static site - no build needed'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": ["visitor", "registration", "unp"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
